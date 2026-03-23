@@ -80,6 +80,8 @@ app.UseCors(CORS_POLICY);
 
 app.UseAuthorization();
 
+app.MapHealthChecks("/health");
+
 app.UseFastEndpoints();
 
 app.UseSwaggerGen();
